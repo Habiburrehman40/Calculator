@@ -1,4 +1,3 @@
-Got it 👍 Here’s the English version of the README for your GitHub repo. Just copy-paste this as `README.md`:
 # Sleeping-ML 🐨💤
 
 A Machine Learning project to analyze and predict animal sleep patterns based on biological and environmental features.
@@ -57,6 +56,4 @@ ML Engineer | AI Automation Enthusiast
 - [ ] Hyperparameter tuning with GridSearchCV
 - [ ] Deploy as Streamlit web app for live predictions
 
-**Tip for recruiters:** Add 1-2 plots from your notebook under a `## Visualizations` section. Recruiters love seeing EDA graphs.
 
-Want me to add a "Key Findings" section if you tell me which model performed best and the R² score?
