@@ -55,5 +55,3 @@ ML Engineer | AI Automation Enthusiast
 - [ ] Feature engineering on risk indices
 - [ ] Hyperparameter tuning with GridSearchCV
 - [ ] Deploy as Streamlit web app for live predictions
-
-
